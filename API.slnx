@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AdminTools/AdminTools.csproj" Id="02ec5e76-0d4b-4a88-a559-efbeb72eaedf" />
+  <Project Path="API/API.csproj" />
+  <Project Path="Common/Common.csproj" Id="bc5f17f6-4a29-4912-97bd-71e274ef87cc" />
+  <Project Path="Portal/Portal.csproj" Id="7392f59a-db6f-4131-a57c-a24a4cc19ad8" />
+</Solution>
